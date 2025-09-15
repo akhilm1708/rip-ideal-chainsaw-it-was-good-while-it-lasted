@@ -8,5 +8,6 @@ If you’re asking yourself if there’s a real purpose, congratulations—you�
 WE are cooking gang.
 Keep the stove on. Keep the noise up. Keep it moving forward.
 
+https://tinyurl.com/28d48hx4
 https://google.com
 https://tinyurl.com/28d48hx4
